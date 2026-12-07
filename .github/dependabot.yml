@@ -5,24 +5,30 @@ updates:
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
+    open-pull-requests-limit: 10
 
     groups:
       microsoft-extensions:
         patterns:
           - "Microsoft.Extensions.*"
-        update-types:
-          - "minor"
-          - "patch"
+
+      test-dependencies:
+        patterns:
+          - "xunit.v3"
+          - "xunit.runner.visualstudio"
+          - "Microsoft.NET.Test.Sdk"
 
   - package-ecosystem: docker
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
+    open-pull-requests-limit: 10
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
+    open-pull-requests-limit: 10
